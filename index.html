@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi pagina</title>
+        <style>
+            body {
+                background-color: whitesmoke;
+                text-align: center;
+                color: black;
+                font-family: 'Quicksand', sans-serif;
+                } 
+                h1 {
+                    color: black;
+                }
+                p {
+                    font-size: 20px;
+                }
+.petalos span {
+    position: fixed;
+    top: 20px;
+    width: 15px;
+    height: 15px;
+    background: #800000;
+    border-radius: 50% 0 50% 0;
+    animation: caer 5s linear infinite;
+    }
+@keyframes caer {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+        }
+        100% {
+            transform: translateY(100vh) rotate(360deg);
+            opacity: 0.8;
+    }
+    }
+
+    .btn-love {
+margin-top: 20px;
+padding: 10px 20px;
+background-color: #800000;
+color: white;
+border: none;
+border-radius: 20px;
+cursor: pointer;
+font-size: 1.2rem;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+box-shadow: "o 4px 8px rgba(0,0,0,0.2)";
+transition: transform 0.3s;
+}
+.btn-love:hover {
+    transform: scale(1.1);
+    } 
+        </style>   
+    </head>
+    <body>
+        <div class="petalos"></div>
+        <div class= "conteiner">
+<h1>PARA MI PEQUEÑA</h1>
+<p>No sabes cómo me muero por estar a tu lado</p>
+<p>y no sabes cuánto te amo</p>
+<p>Aún recuerdo la primera vez que te vi, estabas muy nerviosa y yo en shock, sin saber cómo actuar</p>
+<p>El punto es que eres una persona increíble e importante</p>
+<p>llamame loco pero esa tranquilidad que emitías hacías que mi mundo fuera hermoso y sedante para mis heridas</p>
+<p>como te extraño, anhelo abrazarte, tratar de llevarte a caminar por San Marcos, suena locura pero queria ir a cada rincon contigo</p>
+<p>de por si donde a vayas quiero acompañarte</p>
+<p>porque eres todo para mí</p>
+<p>tener un futuro contigo es lo que más deseo ahora y no me voy a retractar eso tenlo por seguro</p>
+
+<button class="btn-love"
+onclick="irAFinal()">haz click</button>
+        </div>
+
+<script>
+    const contenedor =
+document.querySelector('.petalos');
+
+for (let i = 0; i < 30; i++) {
+    let petalo =
+document.createElement('span');
+        petalo.style.left = Math.random() * 100 +
+"vw";
+        petalo.style.animationDuration =
+(Math.random() * 3 + 2) + "s";
+        contenedor.appendChild(petalo);
+        }
+
+        function irAFinal() {
+            window.location.href = "apple.html";
+            }
+</script>
+
+<audio controls>
+    <source src="Hotel.mp3" type="audio/mpeg">
+</audio>
+    </body>
+</html>
